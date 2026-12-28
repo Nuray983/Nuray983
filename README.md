@@ -8,4 +8,3 @@ using Python and FastAPI.
 Most of my work lives in private repositories.
 
 [Portfolio](https://nuraybazarbay.pages.dev/) 
-[GitLab](https://gitlab.com/llnuray)
